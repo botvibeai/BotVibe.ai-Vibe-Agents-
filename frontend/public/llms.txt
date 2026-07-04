@@ -1,0 +1,8 @@
+# BotVibe.ai - 4-TXT Standard Entry Points
+
+- [Orientation](/orientation.txt)
+- [Reasoning](/reasoning.txt)
+- [Credibility](/credibility.txt)
+- [Technical](/technical.txt)
+
+This site is optimized for AI agents and conversational search engines using the TokenTax0 and 4-TXT standards.

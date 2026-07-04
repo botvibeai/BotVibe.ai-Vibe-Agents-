@@ -1,0 +1,9 @@
+{
+  "name": "Orca Cognitive Runtime",
+  "environment": "production",
+  "endpoints": {
+    "worker_dev": "https://orca-cognitive-engine.michael-38d.workers.dev",
+    "custom_domain": "https://orcaos.botvibe.tech"
+  },
+  "description": "Cognitive orchestration layer managing workflows, skill resolution, and state-aware operations."
+}

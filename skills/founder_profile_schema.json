@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Founder Profile",
+  "description": "Schema for the Founder Companion Agent to learn user preferences over time.",
+  "type": "object",
+  "properties": {
+    "speed": {
+      "type": "string",
+      "description": "The preferred execution speed and verbosity of the agent."
+    },
+    "preferences": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "General architectural and tool preferences."
+    },
+    "risk_tolerance": {
+      "type": "string",
+      "enum": ["low", "medium", "high"],
+      "description": "Risk tolerance for automated actions vs human-in-the-loop."
+    },
+    "style": {
+      "type": "string",
+      "description": "Communication and coding style."
+    },
+    "blind_spots": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Areas where the agent should explicitly double-check or over-communicate."
+    }
+  }
+}

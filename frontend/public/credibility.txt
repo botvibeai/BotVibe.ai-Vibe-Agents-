@@ -1,0 +1,6 @@
+BotVibe.ai Credibility and Verification
+
+Sources and Algorithms:
+- Shamir's Secret Sharing Scheme (k=3, n=5) over GF(2^8) using Lagrange polynomial interpolation.
+- TokenTax0 normalization using dynamic language expansion factors.
+- Zero-Trust dynamic bootstrapping via Cloudflare API.

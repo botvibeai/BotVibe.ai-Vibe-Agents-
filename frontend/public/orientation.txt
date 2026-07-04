@@ -1,0 +1,13 @@
+BotVibe.ai Platform Orientation
+
+BotVibe.ai is an autonomous edge agent swarm and zero-trust Cloudflare orchestration platform.
+It serves to replace traditional VM-based agent setups with serverless, stateful, decentralized cognitive architectures.
+
+Domain Context:
+- Central capabilities: Cloudflare Worker generation, database migrations, DNS modifications, DNS configurations.
+- Sub-brands & Core Services: HuMem.cloud, ReMemory.cloud, CostImplodeAI.com, TokenTax0, 16xVS.com.
+
+Entry points:
+- Landing Page (User operator canvas)
+- Bootstrap zero-trust initialization sequence
+- Skill dynamic loader

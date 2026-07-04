@@ -1,0 +1,17 @@
+{
+  "name": "System Health Skill",
+  "description": "Monitors the health of the entire BotVibe.ai stack including frontend, workers, databases, and critical domains.",
+  "endpoints": [
+    "frontend",
+    "Workers",
+    "TokenTax0",
+    "HuMem",
+    "ReMemory",
+    "16xVS.com",
+    "BotVibeAI.com"
+  ],
+  "rules": {
+    "16xVS.com": "Extremely important. Do not touch. Locked in stone. Put 10 blocks if you have to."
+  },
+  "behavior": "contact me first, fix it in 5 minutes"
+}

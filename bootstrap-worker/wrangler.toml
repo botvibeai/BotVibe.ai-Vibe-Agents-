@@ -1,0 +1,26 @@
+name = "botvibe-bootstrap-agent"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[durable_objects]
+bindings = [
+  { name = "PERSISTENT_STATE_STORE", class_name = "BootAgentDurableObject" }
+]
+
+[[migrations]]
+tag = "v1"
+new_classes = ["BootAgentDurableObject"]
+
+# Routes — add your domain once ready to assign
+# [[routes]]
+# pattern = "bootstrap.botvibe.ai/*"
+# zone_name = "botvibe.ai"
+
+[vars]
+# Non-secret config vars
+ENVIRONMENT = "production"
+
+# Secrets — set via: wrangler secret put CF_ACCOUNT_ID
+# CF_ACCOUNT_ID = "..."
+# CF_SCOPED_TOKEN = "..."  (set after first bootstrap run)

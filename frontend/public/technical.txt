@@ -1,0 +1,5 @@
+BotVibe.ai Technical Schemas
+
+APIs and Key Structures:
+- Cloudflare scoped tokens: generated via `POST /client/v4/user/tokens` dynamically. Requires `permission_groups` resolution.
+- TokenTax0 proxy: `POST /normalize-tokens`. Calculates normalized costs against $2.99/1M standard using character ranges (\u0900-\u097F for Devanagari, etc.).

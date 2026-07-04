@@ -1,0 +1,29 @@
+name = "orca-cognitive-engine"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Custom domain route
+# Custom domain routing removed – deploy using default workers.dev subdomain or proper DNS configuration.
+# [[routes]]
+# pattern = "orcaos.botvibe.tech/*"
+# custom_domain = true
+
+[vars]
+ENVIRONMENT = "production"
+HUMEM_ENDPOINT = "https://humem.cloud"
+COSTIMPLODE_GATEWAY_KEY = ""
+
+
+SERVICE_NAME = "orca-cognitive-engine"
+
+# Secrets — set via wrangler CLI:
+# wrangler secret put COSTIMPLODE_GATEWAY_KEY
+# wrangler secret put CF_ACCOUNT_ID
+
+[ai]
+binding = "AI"
+[[migrations]]
+tag = "v2"
+new_classes = []
+deleted_classes = ["AppRunner"]

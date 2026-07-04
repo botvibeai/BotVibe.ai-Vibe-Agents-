@@ -1,0 +1,9 @@
+{
+  "name": "Linea-1 Assembly Pipeline",
+  "environment": "staging",
+  "endpoints": {
+    "worker_dev": "https://linea-orca-api-staging.michael-38d.workers.dev",
+    "custom_domain": "https://linea-1.botvibe.tech"
+  },
+  "description": "High-throughput edge deployment pipeline and zero-downtime hot swaps engine."
+}

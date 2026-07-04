@@ -1,0 +1,7 @@
+BotVibe.ai Reasoning and Architecture Logic
+
+- Decentralized Edge Swarms: Minimizes inference cost via discrete programmatic "Skills" rather than monolithic context windows.
+- Zero-Trust Bootstrapping: Ensures short-lived, explicitly scoped Cloudflare API tokens instead of long-lived master keys.
+- TokenTax0 Billing Normalization: Normalizes compute costs across non-Latin alphabets using character block evaluation and dynamic expansion coefficients.
+- Memory: Left-Brain (SQL/Graph) and Right-Brain (TKG Episodic) structures hosted on embedded edge databases (ArcadeDB).
+- Gating: Human-in-the-loop checkpoints via Orca and Linea-1 assembly pipelines.

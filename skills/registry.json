@@ -1,0 +1,14 @@
+{
+  "skills": [
+    {
+      "id": "system_health",
+      "path": "./system_health.json"
+    }
+  ],
+  "schemas": [
+    {
+      "id": "founder_profile",
+      "path": "./founder_profile_schema.json"
+    }
+  ]
+}

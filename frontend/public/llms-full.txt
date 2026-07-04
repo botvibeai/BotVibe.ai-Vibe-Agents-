@@ -1,0 +1,8 @@
+# BotVibe.ai - Complete 4-TXT Documentation
+
+For a full breakdown of BotVibe.ai architecture, memory systems (HuMem / ReMemory), and cost optimization logic (TokenTax0 / CostImplodeAI), see the corresponding 4-TXT sub-files:
+
+- /orientation.txt
+- /reasoning.txt
+- /credibility.txt
+- /technical.txt
